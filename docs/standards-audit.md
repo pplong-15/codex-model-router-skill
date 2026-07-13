@@ -20,7 +20,7 @@ maximum_context: README, SKILL.md, scripts, route tables, validation output
 | Fail closed | PASS | Current-session auto route returns `HOST_CONTROL_REQUIRED` without host control |
 | Secret safety | PASS BY DESIGN | Probe reads only safe config keys; execution uses argument arrays |
 | Minimal smoke | PASS | `PASS probe=1 scenes=12 auto_dry_run=1 current_session_fail_closed=1 json_templates=3` |
-| Independent verifier | PASS | Verifier session `019f5ca1-2c12-7df0-af60-b11ed8bb5621`; findings: none |
+| Independent verifier | PASS | Independent read-only review; findings: none |
 | Public release | READY | GitHub URL assigned during publication |
 
 ## Validation Result
@@ -35,7 +35,7 @@ did_not_prove: real-account workflow validation was not run; no claim of current
 
 ```text
 status: SMOKE_PASSED_PUBLICATION_READY
-output_dir: /Users/Zhuanz/Documents/Codex/2026-07-14/codex-model-router-skill-open-source
+output_dir: <local-repository-path>
 what_passed: instruction, probe, 12 scenes, advisory, automatic next-run dry-run, current-session fail-close, JSON templates, independent verifier
 what_failed: none
 did_not_prove: real target-model launch and resulting session metadata; workflow_validated remains unclaimed
