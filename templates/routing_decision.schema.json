@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/pplong-15/codex-model-router-skill/routing_decision.schema.json",
+  "title": "Codex Model Routing Decision",
+  "type": "object",
+  "required": ["status", "task", "detected_context", "recommendation", "match_result", "action", "did_not_prove", "redline_check"],
+  "properties": {
+    "status": {"const": "route_ready"},
+    "task": {
+      "type": "object",
+      "required": ["scene", "level", "model_class"]
+    },
+    "detected_context": {"type": "object"},
+    "recommendation": {
+      "type": "object",
+      "required": ["policy_ideal_model", "executable_model", "availability", "executable_reasoning_effort", "service_tier"]
+    },
+    "match_result": {
+      "type": "object",
+      "required": ["decision", "runtime_context_verified"]
+    },
+    "action": {
+      "type": "object",
+      "required": ["mode", "scope", "status", "execute", "launch_argv"]
+    },
+    "did_not_prove": {"type": "array", "items": {"type": "string"}},
+    "redline_check": {"type": "object"}
+  },
+  "additionalProperties": true
+}

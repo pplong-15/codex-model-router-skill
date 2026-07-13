@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "principle": "Use the lowest capability and reasoning effort that can meet the acceptance test.",
+  "scenes": {
+    "quick_answer": {"level": "S0", "model_class": "clear_repeatable", "reasoning_effort": "low"},
+    "simple_edit": {"level": "S0", "model_class": "clear_repeatable", "reasoning_effort": "low"},
+    "batch_formatting": {"level": "S0", "model_class": "clear_repeatable", "reasoning_effort": "low"},
+    "ocr_document_extraction": {"level": "S0", "model_class": "clear_repeatable", "reasoning_effort": "low"},
+    "code_change": {"level": "S1", "model_class": "everyday_workhorse", "reasoning_effort": "medium"},
+    "web_research": {"level": "S1", "model_class": "everyday_workhorse", "reasoning_effort": "medium"},
+    "debugging": {"level": "S2", "model_class": "complex_frontier", "reasoning_effort": "high"},
+    "multi_file_refactor": {"level": "S2", "model_class": "complex_frontier", "reasoning_effort": "high"},
+    "architecture_design": {"level": "S2", "model_class": "complex_frontier", "reasoning_effort": "high"},
+    "long_context_handoff": {"level": "S2", "model_class": "complex_frontier", "reasoning_effort": "high"},
+    "review_verifier": {"level": "S3", "model_class": "strongest_confirmed", "reasoning_effort": "xhigh"},
+    "high_stakes_analysis": {"level": "S3", "model_class": "strongest_confirmed", "reasoning_effort": "xhigh"}
+  },
+  "model_families": {
+    "clear_repeatable": ["gpt-5.6-luna", "gpt-5.4-mini", "gpt-5.3-codex-spark"],
+    "everyday_workhorse": ["gpt-5.6-terra", "gpt-5.5", "gpt-5.4", "gpt-5.3-codex"],
+    "complex_frontier": ["gpt-5.6-sol", "gpt-5.5", "gpt-5.4"],
+    "strongest_confirmed": ["gpt-5.6-sol", "gpt-5.5", "gpt-5.4"]
+  },
+  "availability_rule": "Prefer candidates confirmed by codex debug models. Treat official-only and configured-unlisted models as unverified until launch."
+}

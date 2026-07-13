@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "roles": {
+    "router": {"default_scene": "quick_answer", "reasoning_effort": "low", "rule": "Classify and stop; do not solve the full task."},
+    "builder": {"default_scene": "code_change", "reasoning_effort": "medium", "rule": "Increase to high for multi-file or ambiguous changes."},
+    "researcher": {"default_scene": "web_research", "reasoning_effort": "medium", "rule": "Increase to high for multi-source conflict resolution."},
+    "verifier": {"default_scene": "review_verifier", "reasoning_effort": "xhigh", "rule": "Independent evidence and veto authority are required."},
+    "document_writer": {"default_scene": "code_change", "reasoning_effort": "medium", "rule": "Use high only for complex synthesis or sensitive wording."},
+    "memory_agent": {"default_scene": "long_context_handoff", "reasoning_effort": "high", "rule": "Preserve validated facts and failure patches only."},
+    "manager_rescue": {"default_scene": "high_stakes_analysis", "reasoning_effort": "xhigh", "rule": "Use only for S3 blockers, milestones, and route correction."}
+  }
+}
